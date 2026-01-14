@@ -1,0 +1,54 @@
+{
+  "name": "grapes",
+  "version": "0.1.0",
+  "description": "Immutable Markdown builder with nested transforms for AI agents and dynamic context generation",
+  "type": "module",
+  "license": "MIT",
+  "author": "Karl Clement",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/karlclement/grapes.git",
+    "directory": "packages/grapes"
+  },
+  "homepage": "https://github.com/karlclement/grapes#readme",
+  "bugs": {
+    "url": "https://github.com/karlclement/grapes/issues"
+  },
+  "keywords": [
+    "markdown",
+    "builder",
+    "content",
+    "ai",
+    "llm",
+    "context",
+    "immutable",
+    "ast",
+    "xml",
+    "html"
+  ],
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./internals": {
+      "import": "./dist/internals.js",
+      "types": "./dist/internals.d.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {},
+  "publishConfig": {
+    "access": "public"
+  }
+}
